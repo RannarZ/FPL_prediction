@@ -1,0 +1,63 @@
+lm = lgb.LGBMRegressor(n_estimators=2000, learning_rate=0.02, num_leaves=255, min_child_samples=20,
+                        subsample=0.7, colsample_bytree=0.7, n_jobs=-1, random_state=RNG,
+                        objective='quantile', alpha=0.5, verbose=-1)
+
+Default LightGBM median: MAE 0.8650  Spearman 0.744
+Num leaves 300 LightGBM median: MAE 0.8663  Spearman 0.744
+Num leaves 200 LightGBM median: MAE 0.8642  Spearman 0.744
+Num leaves 150 LightGBM median: MAE 0.8636  Spearman 0.742
+LightGBM median (leaves: 140): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120): MAE 0.8624  Spearman 0.740 *
+LightGBM median (leaves: 110): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100): MAE 0.8626  Spearman 0.740
+
+
+LightGBM median (leaves: 140, estimators: 2300): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 2300): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 2300): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 2300): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 2300): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 2200): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 2200): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 2200): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 2200): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 2200): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 2100): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 2100): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 2100): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 2100): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 2100): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 2000): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 2000): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 2000): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 2000): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 2000): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 1900): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 1900): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 1900): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 1900): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 1900): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 1800): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 1800): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 1800): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 1800): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 1800): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 1700): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 1700): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 1700): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 1700): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 1700): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 1600): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 1600): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 1600): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 1600): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 1600): MAE 0.8626  Spearman 0.740
+LightGBM median (leaves: 140, estimators: 1500): MAE 0.8635  Spearman 0.742
+LightGBM median (leaves: 130, estimators: 1500): MAE 0.8627  Spearman 0.742
+LightGBM median (leaves: 120, estimators: 1500): MAE 0.8624  Spearman 0.740
+LightGBM median (leaves: 110, estimators: 1500): MAE 0.8629  Spearman 0.740
+LightGBM median (leaves: 100, estimators: 1500): MAE 0.8626  Spearman 0.740
+
+=========== BEST ==========
+LightGBM median (leaves: 120, estimators: 1500): MAE 0.8624  Spearman 0.740
