@@ -1,0 +1,12 @@
+Transformer (sequence model) — Mattias
+=====================================
+
+Setup: 2 encoder layers, 4 heads, d=32, sequence = last 10 gameweeks
+(8 stats: minutes, points, goals, assists, CS, ICT, saves, bonus),
+context = position + price + rolling form + odds. L1 loss, Adam, 12 epochs.
+
+Validation (2024-25): MAE 0.9235
+Test (2025-26):       MAE 0.8756   Spearman 0.700
+
+=========== BEST ==========
+Test MAE 0.8756, Spearman 0.700
