@@ -1,0 +1,43 @@
+RIDGE REGRESSION - FPL POINTS PREDICTION
+
+Model: Ridge Regression
+Preprocessing: StandardScaler
+Input features: 31
+Target: Next gameweek FPL points
+
+DATA SPLIT
+Training: 2016-17 to 2023-24
+Validation: 2024-25
+Testing: 2025-26
+
+Training samples: 164891
+Validation samples: 26795
+Test samples: 28906
+
+HYPERPARAMETER TUNING
+   Alpha      MAE     RMSE  Spearman
+10000.00 1.103299 2.143582  0.660672
+   10.00 1.103487 2.134158  0.670008
+    1.00 1.103505 2.134129  0.670048
+    0.10 1.103510 2.134126  0.670055
+    0.01 1.103510 2.134126  0.670055
+  100.00 1.103513 2.134406  0.669792
+ 1000.00 1.103795 2.136399  0.667957
+
+Best Alpha: 10000.0
+
+FINAL TEST RESULTS
+MAE: 1.0144
+RMSE: 1.9759
+Spearman: 0.7013
+
+CONCLUSION
+Ridge Regression provides a regularized linear
+comparison model for FPL points prediction.
+Alpha was selected using validation MAE.
+
+LIMITATIONS
+Missing gameweeks are assumed to have zero points.
+Backward filling may introduce future information.
+Actual negative target values are preserved.
+A full data leakage audit has not been completed.
